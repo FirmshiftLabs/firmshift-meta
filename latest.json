@@ -1,0 +1,12 @@
+{
+  "version": "2.3.0",
+  "url": "https://ko-fi.com/s/70ad2f65aa",
+  "note": "Firmshift 2.3.0 with Visual Controller Studio and security updates.",
+  "notes": {
+    "en": "Firmshift 2.3.0 with Visual Controller Studio and security updates.",
+    "ru": "Выпуск Firmshift 2.3.0: визуальная схема геймпада в Studio и обновление защиты.",
+    "es-MX": "Firmshift 2.3.0 con esquema visual del control en Studio y mejoras de seguridad.",
+    "pt-BR": "Firmshift 2.3.0 com esquema visual do controle no Studio e melhorias de segurança.",
+    "it": "Firmshift 2.3.0 con schema visivo del controller in Studio e aggiornamenti di sicurezza."
+  }
+}
