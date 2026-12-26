@@ -1,0 +1,12 @@
+{
+  "version": "1.1.1",
+  "url": "https://github.com/FirmshiftLabs/Firmshift/releases/latest",
+  "note": "Firmshift T7 Pro 1.1.1 with Creem/Crypto checkout, dual-key verification, and updated 5-language help.",
+  "notes": {
+    "en": "Firmshift T7 Pro 1.1.1 with Creem/Crypto checkout, dual-key verification, and updated 5-language help.",
+    "ru": "Firmshift T7 Pro 1.1.1: оплата картой Creem/криптой, два ключа проверки и обновленная справка.",
+    "es-MX": "Firmshift T7 Pro 1.1.1 con pago Creem/cripto, doble clave de verificación y ayuda actualizada.",
+    "pt-BR": "Firmshift T7 Pro 1.1.1 com pagamento Creem/cripto, chave dupla e ajuda atualizada.",
+    "it": "Firmshift T7 Pro 1.1.1 con checkout Creem/cripto, doppia chiave e guida aggiornata."
+  }
+}
