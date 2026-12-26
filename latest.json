@@ -1,12 +1,12 @@
 {
-  "version": "2.3.0",
+  "version": "2.3.1",
   "url": "https://github.com/FirmshiftLabs/Firmshift/releases/latest",
-  "note": "Firmshift 2.3.0 with Visual Controller Studio and security updates.",
+  "note": "Firmshift 2.3.1 with Creem/Crypto checkout, dual-key verification, and USB/flash fixes.",
   "notes": {
-    "en": "Firmshift 2.3.0 with Visual Controller Studio and security updates.",
-    "ru": "Выпуск Firmshift 2.3.0: визуальная схема геймпада в Studio и обновление защиты.",
-    "es-MX": "Firmshift 2.3.0 con esquema visual del control en Studio y mejoras de seguridad.",
-    "pt-BR": "Firmshift 2.3.0 com esquema visual do controle no Studio e melhorias de segurança.",
-    "it": "Firmshift 2.3.0 con schema visivo del controller in Studio e aggiornamenti di sicurezza."
+    "en": "Firmshift 2.3.1 with Creem/Crypto checkout, dual-key verification, and USB/flash fixes.",
+    "ru": "Выпуск Firmshift 2.3.1: оплата картой Creem/криптой, два ключа проверки и исправления USB/прошивки.",
+    "es-MX": "Firmshift 2.3.1 con pago Creem/cripto, doble clave de verificación y correcciones USB/flash.",
+    "pt-BR": "Firmshift 2.3.1 com pagamento Creem/cripto, chave dupla e correções de USB/flash.",
+    "it": "Firmshift 2.3.1 con checkout Creem/cripto, doppia chiave e correzioni USB/flash."
   }
 }
